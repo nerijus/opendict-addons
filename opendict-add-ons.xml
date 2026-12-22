@@ -34,6 +34,19 @@
     <size>331</size>
   </add-on>
   <add-on type="plain-dictionary">
+    <name>Anglų–lietuvių kalbų kompiuterijos žodynėlis</name>
+    <version>2009.12.16</version>
+    <authors>
+      <author name="Valentina Dagienė" email=""/>
+      <author name="Gintautas Grigas" email=""/>
+      <author name="Tatjana Jevsikova" email=""/>
+    </authors>
+    <description>English-Lithuanian dictionary of computer terms. Words copied from http://www.likit.lt/en-lt/ on 2009-12-16. Žodynėlį leista laisvai ir nemokamai platinti, nurodant jo autorius (free redistribution is permitted if the authors are credited).</description>
+    <md5>09b2c550a200a2152e1bb6e77e31a6d9</md5>
+    <url>https://nerijus.github.io/opendict-addons/Dictionaries/Kompiuterijos-zodynelis-English-Lithuanian-2009.12.16.zip</url>
+    <size>89</size>
+  </add-on>
+  <add-on type="plain-dictionary">
     <name>Russian-English Slavic Korolew</name>
     <version>0.1</version>
     <authors>
