@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opendict-add-ons>
+  <add-on type="plain-dictionary">
+    <name>English-Russian Slavic Muller's</name>
+    <version>0.1</version>
+    <authors>
+      <author name="Martynas Jocius" email="mjoc@akl.lt"/>
+    </authors>
+    <description>This dictionary is taken from ftp://ftp.ifmo.ru/unix/unix-soft/utils/dictionaries/slowo/dicts/.</description>
+    <md5>de2272932e2a6e40a5473a1433c6e560</md5>
+    <url>https://nerijus.github.io/opendict-addons/Dictionaries/Slavic-Muller-English-Russian-0.1.zip</url>
+    <size>2388</size>
+  </add-on>
+  <add-on type="plain-dictionary">
+    <name>Freedict Hungarian-English</name>
+    <version>0.1</version>
+    <authors>
+      <author name="Irena Baliukonytė" email="irena.baliukonyte@mif.vu.lt"/>
+    </authors>
+    <description>For more information visit http://www.freedict.org</description>
+    <md5>49219d4fb04c1c8ec929917793a6c567</md5>
+    <url>https://nerijus.github.io/opendict-addons/Dictionaries/Freedict-Hungarian-English-0.1.zip</url>
+    <size>3474</size>
+  </add-on>
+  <add-on type="plain-dictionary">
+    <name>Russian-English Slavic "main"</name>
+    <version>0.1</version>
+    <authors>
+      <author name="Martynas Jocius" email="mjoc@akl.lt"/>
+    </authors>
+    <description>This dictionary is taken from ftp://ftp.ifmo.ru/unix/unix-soft/utils/dictionaries/slowo/dicts/.</description>
+    <md5>b50d4e84be8aa984235345737fb3cd17</md5>
+    <url>https://nerijus.github.io/opendict-addons/Dictionaries/Slavic-main-Russian-English-0.1.zip</url>
+    <size>331</size>
+  </add-on>
+  <add-on type="plain-dictionary">
+    <name>Russian-English Slavic Korolew</name>
+    <version>0.1</version>
+    <authors>
+      <author name="Martynas Jocius" email="mjoc@akl.lt"/>
+    </authors>
+    <description>"Korolew" english-russian dictionary is taken from ftp://ftp.ifmo.ru/unix/unix-soft/utils/dictionaries/slowo/dicts/.</description>
+    <md5>39adae669e16e44fe80e7ed7f844f886</md5>
+    <url>https://nerijus.github.io/opendict-addons/Dictionaries/Slavic-Korolew-Russian-English-0.1.zip</url>
+    <size>3200</size>
+  </add-on>
+  <add-on type="plain-dictionary">
+    <name>German-Russian Slavic Dictionary</name>
+    <version>0.1</version>
+    <authors>
+      <author name="Martynas Jocius" email="mjoc@akl.lt"/>
+    </authors>
+    <description>This dictionary is taken from ftp://ftp.ifmo.ru/unix/unix-soft/utils/dictionaries/slowo/dicts/.</description>
+    <md5>a93bf208ec55992124ba1f7fe97cd692</md5>
+    <url>https://nerijus.github.io/opendict-addons/Dictionaries/Slavic-German-Russian-0.1.zip</url>
+    <size>185</size>
+  </add-on>
+  <add-on type="plain-dictionary">
+    <name>Freedict English-French</name>
+    <version>0.1</version>
+    <authors>
+      <author name="Irena Baliukonytė" email="irena.baliukonyte@mif.vu.lt"/>
+    </authors>
+    <description>For more information visit http://www.freedict.org</description>
+    <md5>24a067e891d2bb654abce2d7a19b49c5</md5>
+    <url>https://nerijus.github.io/opendict-addons/Dictionaries/Freedict-English-French-0.1.zip</url>
+    <size>211</size>
+  </add-on>
+  <add-on type="plain-dictionary">
+    <name>Freedict Spanish-English</name>
+    <version>0.1</version>
+    <authors>
+      <author name="Irena Baliukonytė" email="irena.baliukonyte@mif.vu.lt"/>
+    </authors>
+    <description>For more information visit http://www.freedict.org</description>
+    <md5>2917f42541e0e6ff80ff8550e7a548ac</md5>
+    <url>https://nerijus.github.io/opendict-addons/Dictionaries/Freedict-Spanish-English-0.1.zip</url>
+    <size>117</size>
+  </add-on>
+  <add-on type="plain-dictionary">
+    <name>Freedict Czech-English</name>
+    <version>0.1</version>
+    <authors>
+      <author name="Irena Baliukonytė" email="irena.baliukonyte@mif.vu.lt"/>
+    </authors>
+    <description>For more information visit http://www.freedict.org</description>
+    <md5>611488fd5bc609611b27d5965455dc54</md5>
+    <url>https://nerijus.github.io/opendict-addons/Dictionaries/Freedict-Czech-English-0.1.zip</url>
+    <size>11</size>
+  </add-on>
+  <add-on type="plain-dictionary">
+    <name>Russian-English Slavic Sokrat</name>
+    <version>0.1</version>
+    <authors>
+      <author name="Martynas Jocius" email="mjoc@akl.lt"/>
+    </authors>
+    <description>This dictionary is taken from ftp://ftp.ifmo.ru/unix/unix-soft/utils/dictionaries/slowo/dicts/.</description>
+    <md5>883efa093a421caf2ea011e4a20fa236</md5>
+    <url>https://nerijus.github.io/opendict-addons/Dictionaries/Slavic-Sokrat-Russian-English-0.1.zip</url>
+    <size>483</size>
+  </add-on>
+  <add-on type="plain-dictionary">
+    <name>Freedict Latin-English</name>
+    <version>0.1</version>
+    <authors>
+      <author name="Irena Baliukonytė" email="irena.baliukonyte@mif.vu.lt"/>
+    </authors>
+    <description>For more information visit http://www.freedict.org</description>
+    <md5>72934298bff4c04eea5a1f97e8a9bba1</md5>
+    <url>https://nerijus.github.io/opendict-addons/Dictionaries/Freedict-Latin-English-0.1.zip</url>
+    <size>43</size>
+  </add-on>
+</opendict-add-ons>
